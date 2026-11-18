@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.exe
+
+# Datos locales: nunca al repositorio
+*.db
+*.sqlite
+informes/
+informe_*.pdf
+grafica_*_temp.png
