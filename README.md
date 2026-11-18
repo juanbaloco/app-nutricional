@@ -2,7 +2,7 @@
 
 Aplicación de escritorio para nutricionistas de una clínica de cuarto nivel en Cali. Centraliza el registro de pacientes (regulares y neonatos), sus medidas antropométricas y la evolución del crecimiento comparada con las **curvas de Fenton**, y genera informes en PDF.
 
-> Proyecto académico — Ingeniería de Software, Universidad Autónoma de Occidente (2025). Los datos de las capturas son ficticios.
+> Nació como proyecto de Ingeniería de Software en la Universidad Autónoma de Occidente (2025) y hoy **lo usa en su trabajo diario una nutricionista de una clínica de cuarto nivel en Cali**. Los datos de las capturas son ficticios.
 
 <p align="center">
   <img src="assets/curva-peso-fenton.png" width="48%" alt="Curva de peso según Fenton">
